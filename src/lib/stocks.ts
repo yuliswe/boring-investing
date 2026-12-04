@@ -242,6 +242,14 @@ export const STOCKS: Stock[] = [
     template: 'software',
   },
   {
+    symbol: 'SONY',
+    name: 'Sony Group Corporation',
+    sector: 'Entertainment & Electronics',
+    summary:
+      'Japanese owner of PlayStation, Sony Music and Sony Pictures that also makes image sensors, cameras and TVs, and which spun off its insurance and banking arm in October 2025, leaving games, music and pictures with two thirds of segment profit.',
+    template: 'software',
+  },
+  {
     symbol: 'SPGI',
     name: 'S&P Global Inc.',
     sector: 'Financial Data & Analytics',

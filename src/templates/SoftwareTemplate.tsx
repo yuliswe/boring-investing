@@ -51,6 +51,7 @@ export type SoftwareFinancials = {
   }[];
   revenueSection?: {
     currency?: string;
+    decimals?: number;
     kicker?: string;
     chartNote?: string;
     revenueDesc?: string;
@@ -174,7 +175,7 @@ export function SoftwareTemplate({
   const revFormat = {
     prefix: revSection?.currency ?? '$',
     suffix: 'B',
-    decimals: 2,
+    decimals: revSection?.decimals ?? 2,
   };
   const revSeries: {
     label: string;
