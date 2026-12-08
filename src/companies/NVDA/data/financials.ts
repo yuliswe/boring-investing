@@ -209,8 +209,8 @@ export const debtFundedDemand = {
   rows: [
     {
       label: 'CoreWeave',
-      desc: 'GPU-backed delayed-draw term loans: $2.3B (FY24, the first collateralized by NVIDIA H100s), $7.5B (FY25), $2.6B (FY26), and $8.5B, $3.1B, and $2.6B (FY27). Senior notes and convertibles: $6.34B (FY26) and $9.95B (FY27).\nNVIDIA owns about 11% of CoreWeave and has agreed to buy any CoreWeave capacity that goes unsold through April 2032, worth at least $6.3B. Some notes refinanced earlier debt. A proposed investment-grade loan of at least $4B backed by GPUs and a Meta contract was being marketed in November 2026 and is not counted.',
-      values: ['$42.9B', 'FY24–27', 'Closed', '~11% stake'],
+      desc: 'GPU-backed delayed-draw term loans: $2.3B (FY24, the first collateralized by NVIDIA H100s), $7.5B (FY25), $2.6B (FY26), and $8.5B, $3.1B, $2.6B, and $4.35B (FY27). The $4.35B is a six-year investment-grade loan to a special purpose vehicle, secured by about 60,000 NVIDIA GPUs at Core Scientific’s Dalton, Georgia site and by a Meta contract, which priced on December 3, 2026. Senior notes and convertibles: $6.34B (FY26) and $9.95B (FY27).\nNVIDIA owns about 11% of CoreWeave and has agreed to buy any CoreWeave capacity that goes unsold through April 2032, worth at least $6.3B. Some notes refinanced earlier debt. CoreWeave’s $3B share sale to Jane Street on December 7, 2026 is equity and is not counted.',
+      values: ['$47.2B', 'FY24–27', 'Closed', '~11% stake'],
     },
     {
       label: 'Nebius',
@@ -224,12 +224,12 @@ export const debtFundedDemand = {
     },
     {
       label: 'Firmus',
-      desc: 'A $10.0B facility from Blackstone and Coatue for NVIDIA-based AI factories in Australia (FY27). The facility is committed, and the amount drawn is not disclosed. Firmus withdrew its planned ASX listing in October 2026 and is seeking $3B of private equity, debt, and customer prepayments.',
+      desc: 'A $10.0B facility from Blackstone and Coatue for NVIDIA-based AI factories in Australia (FY27). The facility is committed, and the amount drawn is not disclosed. Firmus withdrew its planned ASX listing in October 2026 and is seeking $3B of private equity, debt, and customer prepayments. A proposed $1.5B bond for GPUs in Batam, Indonesia had not priced by December 8, 2026 and is not counted.',
       values: ['$10.0B', 'FY27', 'Committed', '—'],
     },
     {
       label: 'Nscale',
-      desc: 'A $1.4B delayed-draw term loan (FY27), $3.05B of term loans for Texas and North Carolina sites (FY27) to deploy Blackwell and Rubin systems, a $0.332B Macquarie loan to buy GPUs for Iceland (FY27), and a $0.9B revolving credit facility (FY27), all from Nscale’s registration statement.\nA $0.725B data center construction loan in Norway is not counted, nor are about $2.54B of short-term Dell equipment leases that the GPU loans may repay, nor the third-party part of its convertible notes, which convert into shares at the IPO.',
+      desc: 'A $1.4B delayed-draw term loan (FY27), $3.05B of term loans for Texas and North Carolina sites (FY27) to deploy Blackwell and Rubin systems, a $0.332B Macquarie loan to buy GPUs for Iceland (FY27), and a $0.9B revolving credit facility (FY27), all from Nscale’s registration statement.\nA $0.725B data center construction loan in Norway is not counted, nor are about $2.54B of short-term Dell equipment leases that the GPU loans may repay, nor the third-party part of its convertible notes, which convert into shares at the IPO. Nscale postponed that IPO to 2027 on December 3, 2026.',
       values: ['$5.68B', 'FY27', 'Closed', '—'],
     },
     {
@@ -244,8 +244,8 @@ export const debtFundedDemand = {
     },
     {
       label: 'Zankore',
-      desc: 'A $3.1B loan from ING, Natixis, QNB, and UOB to buy NVIDIA chips in Indonesia (FY27).',
-      values: ['$3.1B', 'FY27', 'Signed', '—'],
+      desc: 'A $3.1B loan from Citi, ING, Natixis, QNB, and UOB to buy NVIDIA chips in Indonesia, signed with the underwriters in September 2026 (FY27). Bloomberg reported on December 3, 2026 that syndication had stalled, because Zankore had not approved the final financial model and the banks want US export clearance for the chips. NVIDIA’s backstop, a six-year agreement to buy unsold compute of up to 100MW, also had terms still open.',
+      values: ['$3.1B', 'FY27', 'Stalled', 'Backstop'],
     },
     {
       label: 'Crusoe',
@@ -254,8 +254,8 @@ export const debtFundedDemand = {
     },
     {
       label: 'SpaceX / SpaceXAI',
-      desc: 'A master finance lease of NVIDIA Vera Rubin GPUs, signed as a $40B binding commitment on October 26, 2026, and upsized when Apollo and Goldman Sachs priced $44B of senior and subordinated notes on November 20, 2026 (FY27). BlackRock, Goldman Sachs Asset Management, and KKR anchored the notes. Leasing starts in the first half of 2027.\nNVIDIA holds SpaceX shares, which became its largest investment after its xAI stake converted.',
-      values: ['$44.0B', 'FY27', 'Priced', 'Equity stake'],
+      desc: 'A master lease of NVIDIA Vera Rubin GPUs, signed as a $40B binding commitment on October 26, 2026, and funded by $44B of senior and subordinated notes that Apollo and Goldman Sachs priced on November 20, 2026 (FY27). The definitive lease, signed on December 1, 2026, covers up to $51.3B of GPU pods, of which $43.6B is financed at 8.28% over about five years and about $7.7B is SpaceX’s own initial rent. BlackRock, Goldman Sachs Asset Management, and KKR anchored the notes. Leasing starts in the first half of 2027.\nNVIDIA holds SpaceX shares, which became its largest investment after its xAI stake converted.',
+      values: ['$43.6B', 'FY27', 'Signed', 'Equity stake'],
     },
     {
       label: 'Volta Infrastructure',
@@ -289,17 +289,17 @@ export const debtFundedDemand = {
     },
     {
       label: 'Smaller GPU loans',
-      desc: 'HIVE’s BUZZ HPC borrowed about $0.129B at 9% against 2,303 NVIDIA GB200 GPUs contracted to Cohere (October 27, 2026), and NexGen Cloud borrowed $0.106B from USD.AI, Silver Point, and Victory Park against 1,728 NVIDIA HGX B300 GPUs in Finland (October 29, 2026). Both are FY27.',
-      values: ['$0.24B', 'FY27', 'Closed', '—'],
+      desc: 'HIVE’s BUZZ HPC borrowed about $0.129B at 9% against 2,303 NVIDIA GB200 GPUs contracted to Cohere (October 27, 2026), and NexGen Cloud borrowed $0.106B from USD.AI, Silver Point, and Victory Park against 1,728 NVIDIA HGX B300 GPUs in Finland (October 29, 2026), and Corvex closed a $0.038B GPU-backed facility from USD.AI (November 16, 2026). All are FY27.',
+      values: ['$0.27B', 'FY27', 'Closed', '—'],
     },
     {
       label: 'Naver Cloud (Brookfield)',
-      desc: 'About KRW 10.7T of debt, roughly $7.3B, for a Brookfield vehicle that will own NVIDIA Blackwell and Rubin systems and lease them to Naver. KB Kookmin Bank was mandated on November 1, 2026, and the loan has not been signed, so it is not counted.\nNVIDIA bought 4.13% of Naver for $1.0B in a placement that closed on November 6, 2026.',
+      desc: 'About KRW 10.7T of debt, roughly $7.3B, for a Brookfield vehicle that will own NVIDIA Blackwell and Rubin systems and lease them to Naver. KB Kookmin Bank was mandated on November 1, 2026, and the loan had not been signed by December 8, 2026, so it is not counted.\nNVIDIA bought 4.13% of Naver for $1.0B in a placement that closed on November 6, 2026.',
       values: ['$7.3B', 'FY27?', 'Mandated', '4.13% stake'],
     },
     {
       label: 'Total',
-      values: ['$156.5B', '', '$149.2B counted', ''],
+      values: ['$160.4B', '', '$153.1B counted', ''],
     },
   ],
 };
@@ -317,8 +317,8 @@ export const circularOutflowYears = [
 export const circularOutflowLines = [
   {
     label: 'Equity stakes',
-    desc: 'Cash paid for equity in other companies, such as AI model makers, AI clouds, and infrastructure financiers.\nFY21 and FY22 are “Investments and other, net”, the only line the filings give for those years. FY26 adds the $5.0B Intel stake to $17.5B of private equity purchases. FY27E is $58.1B of equity purchases in the first nine months plus the $5.0B of equity investments committed for the rest of the year.',
-    values: [0.034, 0.024, 0.085, 0.862, 1.486, 22.502, 63.1],
+    desc: 'Cash paid for equity in other companies, such as AI model makers, AI clouds, and infrastructure financiers.\nFY21 and FY22 are “Investments and other, net”, the only line the filings give for those years. FY26 adds the $5.0B Intel stake to $17.5B of private equity purchases. FY27E is $58.1B of equity purchases in the first nine months plus the $1.0B Naver placement and the $10.0B Anthropic IPO placement, both settled in Q4.',
+    values: [0.034, 0.024, 0.085, 0.862, 1.486, 22.502, 69.1],
   },
   {
     label: 'Acquisitions',
@@ -337,8 +337,8 @@ export const circularOutflowLines = [
   },
   {
     label: 'Third-party debt',
-    desc: 'Debt that lenders provided to customers to buy NVIDIA hardware, placed in the fiscal year each deal closed or was signed. It counts GPU-backed loans and the corporate debt of AI clouds and AI labs, which is spent mostly on compute.\nData center construction debt (such as Stargate sites and Meta’s Hyperion) and hyperscaler bonds (such as Oracle’s) are excluded, because the tenant or issuer buys GPUs separately. Facility sizes are counted, not amounts drawn. FY27E covers deals signed or priced through November 20, 2026, including SpaceX’s $44B GPU lease financing.',
-    values: [0, 0, 0, 2.3, 8.0, 21.44, 117.44],
+    desc: 'Debt that lenders provided to customers to buy NVIDIA hardware, placed in the fiscal year each deal closed or was signed. It counts GPU-backed loans and the corporate debt of AI clouds and AI labs, which is spent mostly on compute.\nData center construction debt (such as Stargate sites and Meta’s Hyperion) and hyperscaler bonds (such as Oracle’s) are excluded, because the tenant or issuer buys GPUs separately. Facility sizes are counted, not amounts drawn. FY27E covers deals signed or priced through December 8, 2026, including SpaceX’s $43.6B GPU lease financing.',
+    values: [0, 0, 0, 2.3, 8.0, 21.44, 121.43],
   },
 ];
 
@@ -350,7 +350,7 @@ export const circularOutflowYearDetails: Record<string, string> = {
   FY25: 'Equity stakes are purchases of non-marketable equity securities. Third-party debt is CoreWeave’s $7.5B facility from May 2024 and Lambda’s $0.5B GPU-backed loan from April 2024.',
   FY26: 'Equity stakes are $17.50B of non-marketable equity purchases plus the $5.00B Intel stake. Other public equity bought this year is mixed with debt securities in the filing and is not counted. Third-party debt is $6.6B of GPU-backed loans (Valor Compute Infrastructure for xAI $3.5B, CoreWeave $2.6B, Lambda $0.3B, Crusoe $0.2B) plus $14.8B of AI cloud and AI lab corporate debt (CoreWeave notes and convertibles $6.3B, xAI $5.0B, Nebius $2.75B, Crusoe $0.75B). Corporate bond holdings fell this year, so corporate bonds count as zero.',
   FY27E:
-    'Equity stakes are $58.10B paid in the first nine months plus $5.00B committed for the rest of the year. Acquisitions and the Groq payment cover the first nine months only. Corporate bonds are the $3.47B of debt convertible into public equity that NVIDIA held on October 25, 2026, when it held no other corporate bonds. Third-party debt runs through November 20, 2026: $92.8B of GPU-backed loans and leases (SpaceX $44.0B, CoreWeave $14.2B, Firmus $10.0B, Nscale $4.78B, IREN $4.0B, Volta $3.7B, xAI vehicle $3.4B, Zankore $3.1B, Lambda $2.7B, Mistral $0.83B, Nebius $0.8B, GMI Cloud $0.45B, Sharon AI $0.36B, Humain $0.29B, BUZZ HPC $0.13B, NexGen Cloud $0.11B) plus $24.65B of AI cloud corporate debt (Nebius $13.25B, CoreWeave $9.95B, Nscale $0.9B, Core42 $0.55B). Naver’s mandated $7.3B financing and CoreWeave’s proposed $4B loan are not counted.',
+    'Equity stakes are $58.10B paid in the first nine months plus $11.00B settled in Q4: the $1.00B Naver placement and the $10.00B Anthropic IPO placement. NVIDIA reported $5.00B of equity commitments for the rest of the year as of October 25, 2026, without naming them. The Q4 deals already exceed that, so the unnamed commitments are assumed to be among them rather than added on top. Acquisitions and the Groq payment cover the first nine months only. Corporate bonds are the $3.47B of debt convertible into public equity that NVIDIA held on October 25, 2026, when it held no other corporate bonds. Third-party debt runs through December 8, 2026: $96.8B of GPU-backed loans and leases (SpaceX $43.6B, CoreWeave $18.55B, Firmus $10.0B, Nscale $4.78B, IREN $4.0B, Volta $3.7B, xAI vehicle $3.4B, Zankore $3.1B, Lambda $2.7B, Mistral $0.83B, Nebius $0.8B, GMI Cloud $0.45B, Sharon AI $0.36B, Humain $0.29B, BUZZ HPC $0.13B, NexGen Cloud $0.11B, Corvex $0.04B) plus $24.65B of AI cloud corporate debt (Nebius $13.25B, CoreWeave $9.95B, Nscale $0.9B, Core42 $0.55B). Zankore’s $3.1B loan is counted although its syndication has stalled. Naver’s mandated $7.3B financing is not counted.',
 };
 
 export const reverseDcfInputs = {
@@ -373,6 +373,11 @@ export const circularFinancingDeals = {
       label: 'Groq',
       desc: 'A non-exclusive license and hiring deal with total consideration of $17.0B: $13.0B paid at closing in December 2025 (investing activities) and $2.94B paid in the first half of FY27 (financing activities), with the rest due within a year.',
       values: ['$15.94B', 'FY26–27', 'License', 'No'],
+    },
+    {
+      label: 'Anthropic',
+      desc: 'About 120.5M Class N shares, or $10.0B at the $83 IPO price, bought in the $26.0B private placement that closed on November 20, 2026, right after Anthropic’s IPO (FY27). The other buyers were AMD, Broadcom, Google, Micron, Microsoft, and TSMC Partners. Anthropic’s 8-K names NVIDIA as a buyer but does not give each buyer’s amount. Anthropic rents NVIDIA capacity through cloud providers.\nNVIDIA committed up to $10B to Anthropic in November 2025, and any part funded in FY26 sits in the unattributed private stakes below, so the two rows may overlap.',
+      values: ['$10.0B', 'FY27', 'Equity', 'Yes'],
     },
     {
       label: 'xAI',
@@ -421,7 +426,7 @@ export const circularFinancingDeals = {
     },
     {
       label: 'SpaceX',
-      desc: 'About 7.7M SpaceX shares bought in Q3 FY27, disclosed in NVIDIA’s November 2026 13F filing and valued at roughly $1.1B. SpaceX rents NVIDIA GPUs through the $44B lease financing in the debt table.',
+      desc: 'About 7.7M SpaceX shares bought in Q3 FY27, disclosed in NVIDIA’s November 2026 13F filing and valued at roughly $1.1B. SpaceX rents NVIDIA GPUs through the $43.6B lease financing in the debt table.',
       values: ['$1.1B', 'FY27', 'Equity', 'Yes'],
     },
     {
@@ -440,13 +445,8 @@ export const circularFinancingDeals = {
       values: ['$23.2–31.2B', 'FY21–27', 'Equity', 'Unknown'],
     },
     {
-      label: 'Unattributed commitments',
-      desc: 'Equity investments NVIDIA committed to make in the rest of FY27, per the Q3 FY27 CFO commentary, beyond the Naver placement above. The filing does not name them.',
-      values: ['$4.0B', 'FY27', 'Equity', 'Unknown'],
-    },
-    {
       label: 'Total counted',
-      values: ['$118.5B', 'FY21–27', '', ''],
+      values: ['$124.5B', 'FY21–27', '', ''],
     },
     {
       label: 'Not counted: Synopsys and Nokia',
@@ -459,13 +459,8 @@ export const circularFinancingDeals = {
       values: ['$11.9B', 'FY28?', 'Acquisition', 'Unclear'],
     },
     {
-      label: 'Not counted: Anthropic IPO placement',
-      desc: 'NVIDIA agreed to buy about $10B of Anthropic Class N shares at the IPO price, as written into Anthropic’s registration statement in November 2026, within a $26B placement that also includes Alphabet, AMD, Microsoft, Broadcom, and Micron. It settles after the listing, which had not happened by November 18, 2026. Anthropic rents NVIDIA capacity through cloud providers.',
-      values: ['$10.0B', 'FY27?', 'Equity', 'Yes'],
-    },
-    {
       label: 'Not counted: options and intentions',
-      desc: 'The unfunded OpenAI letter of intent for up to $100B (September 2025), an IREN option for up to $2.1B (May 2026), the unexercised $2.7B of Corning warrants, SB Energy’s second $1.5B placement, which settles only with its IPO, a second $1.0B Nscale purchase that has not been confirmed as closed, and a reported $2.5B investment in Thinking Machines Lab that has not been confirmed. NVIDIA also joined a Cohere round in October 2026 without disclosing its amount.',
+      desc: 'The unfunded OpenAI letter of intent for up to $100B (September 2025), an IREN option for up to $2.1B (May 2026), the unexercised $2.7B of Corning warrants, SB Energy’s second $1.5B placement, which settles only with its IPO, a second $1.0B Nscale purchase that was due in November 2026 and was still reported as delayed on December 5, 2026, and a reported $2.5B investment in Thinking Machines Lab that has not been confirmed. NVIDIA also joined a Cohere round in October 2026 without disclosing its amount.',
       values: ['Up to $109.8B', '—', 'Mixed', 'Mostly yes'],
     },
   ],
