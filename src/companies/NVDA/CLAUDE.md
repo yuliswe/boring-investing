@@ -40,7 +40,15 @@ Analytical method: [software](../../methods/software.md)
   exhibits: the press release, CFO commentary, and supplemental financial
   information. Replace them with 10-Q figures once it is filed, in particular
   the split of the $58.10B of nine-month equity purchases between marketable
-  and non-marketable securities, which the 8-K does not give.
+  and non-marketable securities, which the 8-K does not give. NVIDIA filed an
+  NT 10-Q on December 4, 2026, citing the board investigation and material
+  weaknesses, so the 10-Q is expected around December 9.
+
+- **FY27 Q4 equity.** The Equity stakes line counts the Q4 deals that have
+  settled (Naver $1.0B and Anthropic $10.0B) instead of the $5.0B of unnamed
+  equity commitments in the Q3 CFO commentary, on the assumption that those
+  commitments are among the Q4 deals. Revisit this when the 10-K reports
+  full-year equity purchases.
 
 - **Q3 FY27 reporting changes.** From Q3 FY27 NVIDIA reports Data Center
   (split into Hyperscale and AI Clouds, Industrial & Enterprise) and Edge

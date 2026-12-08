@@ -42,7 +42,7 @@ const hero: HeroData = {
   changePct: -0.44,
   priceNote: 'close, 17 November',
   summary:
-    'Designer of GPUs and accelerated computing platforms for AI training and inference, gaming, data center, professional visualization, and autonomous vehicles. NVIDIA designs chips and outsources fabrication to TSMC, earning software-like margins on a hardware business. Founder Jensen Huang resigned as CEO on 11 November 2026, and CFO Colette Kress is interim CEO.',
+    'Designer of GPUs and accelerated computing platforms for AI training and inference, gaming, data center, professional visualization, and autonomous vehicles. NVIDIA designs chips and outsources fabrication to TSMC, earning software-like margins on a hardware business. Founder Jensen Huang resigned as CEO on 11 November 2026 and was reinstated on 22 November while a board investigation continues. NVIDIA delayed its Q3 FY27 10-Q after finding material weaknesses in internal control.',
 };
 
 const priceConfig: PriceConfig = {
@@ -278,7 +278,7 @@ function buildRevenueExcludingCircularSection(): SectionData {
       },
     ],
     chartNote:
-      'The deduction counts third-party debt at facility size, and FY27E counts committed equity investments and debt signed through November 20, 2026, so revenue excluding circular financing is a conservative floor. FY21 is low mostly because of the Mellanox acquisition, whose revenue NVIDIA consolidated after the deal. Click a year to see the subtraction.',
+      'The deduction counts third-party debt at facility size, and FY27E counts equity investments and debt signed through December 8, 2026, so revenue excluding circular financing is a conservative floor. FY21 is low mostly because of the Mellanox acquisition, whose revenue NVIDIA consolidated after the deal. Click a year to see the subtraction.',
   };
 }
 
@@ -362,7 +362,7 @@ const nvdaSections: SectionData[] = [
     id: 'debt-funded-demand',
     title: 'Debt-Funded Demand',
     kicker:
-      'Debt that customers have raised, or are raising, to buy NVIDIA hardware, from FY24 through November 20, 2026. NVIDIA does not guarantee any of it, so it is not a liability, but it shows how much demand depends on credit markets staying open.',
+      'Debt that customers have raised, or are raising, to buy NVIDIA hardware, from FY24 through December 8, 2026. NVIDIA does not guarantee any of it, so it is not a liability, but it shows how much demand depends on credit markets staying open.',
     kind: 'table',
     firstColumn: 'Borrower',
     columns: debtFundedDemand.columns,
@@ -437,6 +437,16 @@ const nvdaSections: SectionData[] = [
     kicker: 'Everything filed in the last twelve months, newest first.',
     kind: 'rows',
     entries: [
+      {
+        kind: 'NT 10-Q',
+        note: 'Late filing notice for the Q3 FY27 10-Q, citing a board investigation and material weaknesses in internal control',
+        date: 'Dec 4 2026',
+      },
+      {
+        kind: '8-K',
+        note: 'Jensen Huang reinstated as President and CEO',
+        date: 'Nov 23 2026',
+      },
       {
         kind: '8-K',
         note: 'Q3 FY27 results, thirteen weeks to 25 October',

@@ -8,6 +8,10 @@
   <https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q>
 - CFO commentary (8-K) for Q4 results with annual cash flow summaries
   <https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K>
+- 8-K reinstating Jensen Huang as CEO (November 23, 2026)
+  <https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm>
+- NT 10-Q for Q3 FY27 (December 4, 2026)
+  <https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm>
 
 ## XBRL data
 
@@ -94,8 +98,29 @@
   <https://octus.com/resources/articles/volta-infrastructure-pricing-slips/>
 - Naver / Brookfield GPU financing (mandated November 1, 2026, not counted):
   <https://en.sedaily.com/finance/2026/11/01/kb-kookmin-bank-arranges-koreas-first-gpu-financing-deal>
-- CoreWeave proposed $4B investment-grade loan (November 2026, not counted):
-  <https://www.bloomberg.com/news/articles/2026-11-11/coreweave-plans-to-raise-at-least-4-billion-in-high-grade-loan>
+- CoreWeave $4.35B Meta-backed GPU loan (proposed November 11, priced
+  December 3, 2026):
+  <https://www.bloomberg.com/news/articles/2026-11-11/coreweave-plans-to-raise-at-least-4-billion-in-high-grade-loan>,
+  <https://theinference.org/article/coreweave-borrows-4-35-billion-on-meta-s-credit-as-its-own-bonds-trade-at-79-cents>,
+  <https://www.briefs.co/news/coreweave-clinches-4-35-billion-investment-grade-loan-as-dem/>
+- CoreWeave $3B share sale to Jane Street (December 7, 2026, not counted):
+  <https://247wallst.com/investing/2026/12/07/coreweave-cfo-nitin-agrawal-says-weve-spent-years-developing-and-proving-this-model-the-stock-is-down-3-after-a-3-billion-share-offering-and-nebius-is-falling-5>
+- SpaceX definitive $51.3B GPU lease, $43.6B financed (December 1, 2026):
+  <https://theinference.org/article/spacex-signs-51-3-billion-gpu-lease-with-apollo-priced-at-8-28-percent>,
+  <https://finance.yahoo.com/technology/ai/articles/spacex-signs-gpu-lease-51-152827170.html>
+- Zankore $3.1B loan syndication stalled (December 3, 2026):
+  <https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop>,
+  <https://finance.yahoo.com/technology/ai/articles/ai-chip-loan-worth-3-031435377.html>
+- Corvex $38M USD.AI GPU facility (November 16, 2026):
+  <https://www.amcompute.com/gpu-financing-tracker>
+- Naver / Brookfield loan still unsigned (November 2026):
+  <https://www.koreaherald.com/article/10921731>
+- Nscale IPO postponed and second NVIDIA convertible purchase delayed
+  (December 2026):
+  <https://slicast.com/commentary/nscale-2026-12-03>,
+  <https://capefearadvisors.substack.com/p/what-closed-and-what-is-still-waiting>
+- Firmus proposed $1.5B bond (not priced):
+  <https://www.datacenterdynamics.com/en/news/firmus-seeks-15bn-bond-offering-report/>
 - Firmus IPO withdrawal and private raise (November 2026):
   <https://thetechcapital.com/firmus-seeks-3-billion-private-funding-after-scrapped-ipo-report/>
 - SpaceX credit ratings (June 18, 2026):
@@ -169,6 +194,11 @@
 - OpenAI $30B (March 2026): <https://letsdatascience.com/blog/nvidia-40-billion-ai-equity-investments-2026-openai-corning-iren>;
   letter of intent: <https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems>
 - Groq $17.0B consideration: FY26 10-K Note 2 (link above)
+- Anthropic $10B IPO placement (closed November 20, 2026): Anthropic 8-K
+  <https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm>,
+  424B4 <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>,
+  NVIDIA's share count <https://www.tradingview.com/news/gurufocus:de797ecf3094b:0-nvidia-stocks-rise-4-63-as-10-billion-anthropic-stake-lands-on-ipo-day/>;
+  November 2025 commitment <https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships>
 - xAI: <https://fnex.com/xai-secures-funding-with-nvidia/>,
   <https://finance.yahoo.com/technology/ai/articles/nvidia-turned-ai-startup-bet-172215753.html>
 - Mellanox: <https://nvidianews.nvidia.com/news/nvidia-completes-acquisition-of-mellanox-creating-major-force-driving-next-gen-data-centers>
@@ -193,8 +223,6 @@
 - Not counted: Synopsys <https://investor.synopsys.com/news/news-details/2025/NVIDIA-and-Synopsys-Announce-Strategic-Partnership-to-Revolutionize-Engineering-and-Design/default.aspx>,
   Nokia <https://www.investing.com/news/company-news/nokia-completes-directed-share-issuance-to-nvidia-93CH-4355080>,
   Hugging Face 8-K <https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000078/nvda-20260902.htm>,
-  Anthropic <https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships>,
-  Anthropic IPO placement <https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html>,
   Hugging Face DOJ inquiry <https://www.cnbc.com/2026/10/28/doj-questions-nvidias-12point9-billion-hugging-face-deal.html>,
   Thinking Machines Lab (unconfirmed) <https://www.inc.com/kevin-haynes/nvidia-may-put-2-5-billion-into-thinking-machines-valuing-the-startup-at-40-billion/91401970>,
   IREN <https://www.investing.com/news/stock-market-news/nvidia-to-invest-up-to-21-billion-in-iren-as-part-of-ai-data-center-deal-4670343>
