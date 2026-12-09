@@ -9,7 +9,10 @@ BaseTemplate  →  SoftwareTemplate  →  MsftPage
 
 `BaseTemplate` renders navbar → hero → header → sections → footer. It accepts
 `sections` and `childSections` separately, merges them by `rank`, and renders
-the sorted result. It also accepts an optional `expenses` array
+the sorted result. Before rendering, it cuts the year axis of every `multi`
+and `trends` section to the latest ten reported years plus the estimate years
+(`windowSectionYears` in `base/yearWindow.ts`), so data files can hold longer
+history than the page shows. It also accepts an optional `expenses` array
 (`ExpensesRowData[]`) and builds the base "Expenses" section (rank 500) from
 it, computing each income-statement line as a share of revenue. When both
 `expenses` and `cashFlow` (`CashFlowRowData[]`) are provided, it also builds a

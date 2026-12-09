@@ -5,6 +5,7 @@ import NextLink from 'next/link';
 import type { ReactNode } from 'react';
 import { LabelPopoverProvider } from './LabelPopover';
 import { buildReverseDcfSections, type ReverseDcfData } from './reverseDcf';
+import { windowSectionYears } from './yearWindow';
 import type {
   NavbarData,
   HeroData,
@@ -566,9 +567,9 @@ export function BaseTemplate({
     baseSections.push(...buildReverseDcfSections(reverseDcf, hero.price));
   }
 
-  const merged = [...sections, ...baseSections, ...(childSections || [])].sort(
-    (a, b) => a.rank - b.rank
-  );
+  const merged = [...sections, ...baseSections, ...(childSections || [])]
+    .sort((a, b) => a.rank - b.rank)
+    .map(windowSectionYears);
 
   return (
     <LabelPopoverProvider>
