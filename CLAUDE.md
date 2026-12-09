@@ -79,6 +79,14 @@ public/
    `references.md`), so the base template renders the reverse DCF sections.
 5. Add any stock-only sections under `src/companies/<SYMBOL>/components/`.
 
+## Updating a stock after annual results
+
+When a company reports a full fiscal year, its estimate year becomes a
+reported year and a new estimate year is added. A page shows at most ten
+reported fiscal years plus one or two estimate years, so the same change must
+drop the oldest reported year from every series on the page. The steps are in
+"Year window" in `src/companies/CLAUDE.md`.
+
 ## Raw data pages
 
 `/data/<SYMBOL>` shows every figure in a company's data files as Excel-style
