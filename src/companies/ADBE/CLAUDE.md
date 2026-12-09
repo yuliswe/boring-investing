@@ -4,11 +4,14 @@ Analytical method: [software](../../methods/software.md)
 
 ## Company-specific notes
 
-- **Segments.** Adobe reports three segments: Digital Media (Creative Cloud
+- **Segments.** Through FY25 Adobe reported three segments: Digital Media (Creative Cloud
   and Document Cloud), Digital Experience (Experience Cloud, analytics, and
   marketing solutions), and Publishing and Advertising (legacy products,
   declining). Through FY17 the segments were named Digital Media, Digital
   Marketing, and Print and Publishing; no restatement accompanied the rename.
+  From FY26 Adobe reports a single reportable segment and instead discloses
+  subscription revenue by customer group. From FY27 those groups are
+  Creativity, Productivity, and CXO (Customer Experience Orchestration).
 
 - **Fiscal year.** Adobe uses a 52/53-week fiscal year ending the Friday
   nearest 30 November, so "FY25" covers the 52 weeks ending 28 November 2025. All figures in the data files use fiscal-year labels.
