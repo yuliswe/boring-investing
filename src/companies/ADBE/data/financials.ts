@@ -225,7 +225,7 @@ export const cashFlowStatementLines = [
   },
   {
     label: 'Other financing cash flow items',
-    desc: 'Other financing activities including excess tax benefits from stock-based compensation (through FY16) and miscellaneous items.',
+    desc: 'Other financing activities not classified as stock or debt transactions.',
     values: [
       -0.237,
       -0.242,
