@@ -6,13 +6,37 @@ actual filing (SEC EDGAR XBRL, 10-K, 10-Q) or a verifiable market-data source
 (Yahoo Finance for prices). When adding or updating a company, fetch the filed
 figures first and transcribe them; do not fill in values that "seem about right."
 
+## Year window
+
+Data files keep every year of history that has been collected. Never delete
+older years from `data/*.ts` to shorten a chart; the raw data page
+(`/data/<SYMBOL>`) shows the full history.
+
+The company page shows **at most ten reported fiscal years plus the forward
+estimate years** (the "E" years, such as FY27E, usually one or two). The
+window slides, so the oldest reported year drops off the page whenever a newer
+one is added. `BaseTemplate` enforces this for every `multi` and `trends`
+section through `windowSectionYears` (`src/templates/base/yearWindow.ts`),
+which keeps the latest ten reported years and every year whose label ends in
+"E". Year labels for estimates must therefore end in "E".
+
+When an update turns an estimate year into a reported year (for example after
+an annual earnings release, when FY26E becomes FY26), add the newly reported
+year and the next estimate year to the data files. The page drops the oldest
+year on its own, but these values are stored and need updating by hand:
+
+1. Recompute each `median10y` over the ten reported years now on the page.
+2. Reword prose that refers to years no longer on the page, such as a
+   `chartNote` that says "grew from $1.1B in FY16".
+
+A page with fewer than ten reported years, because the company is young or
+history is unavailable, shows what it has.
+
 ## Forward-year estimates
 
-Each company page covers the last nine completed fiscal years plus one forward
-fiscal-year estimate (the "E" year, such as FY26E), for a total of ten data
-points per series. The forward estimate must come from a verifiable source, not
-from memory. Prefer management guidance when the company provides it; fall back
-to consensus analyst estimates otherwise.
+The forward estimates must come from a verifiable source, not from memory.
+Prefer management guidance when the company provides it; fall back to
+consensus analyst estimates otherwise.
 
 The last data point in every series must be non-null. If a forward estimate is
 genuinely unavailable for a metric, omit the forward year from that series
