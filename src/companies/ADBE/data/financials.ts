@@ -11,7 +11,8 @@ export const cashFlowStatementYears = [
   'FY23',
   'FY24',
   'FY25',
-  'FY26E',
+  'FY26',
+  'FY27E',
 ];
 
 export const cashFlowStatementLines = [
@@ -29,6 +30,7 @@ export const cashFlowStatementLines = [
       2.905,
       0.472,
       -2.182,
+      -0.705,
       null,
     ],
   },
@@ -36,17 +38,8 @@ export const cashFlowStatementLines = [
     label: 'Operating activities',
     desc: 'Net cash provided by operating activities, starting from net income and adjusted for non-cash charges and working capital changes.',
     values: [
-      2.2,
-      2.913,
-      4.029,
-      4.422,
-      5.727,
-      7.23,
-      7.838,
-      7.302,
-      8.056,
-      10.031,
-      null,
+      2.2, 2.913, 4.029, 4.422, 5.727, 7.23, 7.838, 7.302, 8.056, 10.031,
+      10.448, 11.0,
     ],
   },
   {
@@ -63,6 +56,7 @@ export const cashFlowStatementLines = [
       7.657,
       7.912,
       9.426,
+      10.616,
       null,
     ],
     indent: 1,
@@ -81,6 +75,7 @@ export const cashFlowStatementLines = [
       -0.355,
       0.144,
       0.605,
+      -0.168,
       null,
     ],
     indent: 1,
@@ -99,6 +94,7 @@ export const cashFlowStatementLines = [
       0.776,
       0.149,
       -1.187,
+      -2.173,
       null,
     ],
   },
@@ -116,6 +112,7 @@ export const cashFlowStatementLines = [
       0,
       0,
       -0.017,
+      -1.856,
       null,
     ],
     indent: 1,
@@ -134,6 +131,7 @@ export const cashFlowStatementLines = [
       1.189,
       0.44,
       -0.86,
+      -0.019,
       null,
     ],
     indent: 1,
@@ -152,6 +150,7 @@ export const cashFlowStatementLines = [
       -0.36,
       -0.183,
       -0.179,
+      -0.23,
       null,
     ],
     indent: 1,
@@ -170,6 +169,7 @@ export const cashFlowStatementLines = [
       -0.053,
       -0.108,
       -0.131,
+      -0.068,
       null,
     ],
     indent: 1,
@@ -188,6 +188,7 @@ export const cashFlowStatementLines = [
       -5.182,
       -7.724,
       -11.06,
+      -8.964,
       null,
     ],
   },
@@ -205,6 +206,7 @@ export const cashFlowStatementLines = [
       -4.675,
       -9.816,
       -11.408,
+      -8.995,
       null,
     ],
     indent: 1,
@@ -212,13 +214,13 @@ export const cashFlowStatementLines = [
   {
     label: 'Issuance/Retirement of debt',
     desc: 'Proceeds from issuance of senior notes less repayments of long-term debt at maturity.',
-    values: [0, 0, 2.248, 0, -0.006, 0, 0, -0.5, 1.997, 0.497, null],
+    values: [0, 0, 2.248, 0, -0.006, 0, 0, -0.5, 1.997, 0.497, -0.007, null],
     indent: 1,
   },
   {
     label: 'Cash dividends paid',
     desc: 'Adobe does not pay cash dividends.',
-    values: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, null],
+    values: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, null],
     indent: 1,
   },
   {
@@ -235,6 +237,7 @@ export const cashFlowStatementLines = [
       -0.007,
       0.095,
       -0.149,
+      0.038,
       null,
     ],
     indent: 1,
@@ -244,7 +247,7 @@ export const cashFlowStatementLines = [
     desc: 'Operating cash flow minus capital expenditures (property, equipment, and capitalized internal-use software).',
     values: [
       1.996, 2.735, 3.762, 4.028, 5.308, 6.882, 7.396, 6.942, 7.873, 9.852,
-      10.44,
+      10.218, 10.77,
     ],
   },
 ];
@@ -252,64 +255,78 @@ export const cashFlowStatementLines = [
 const financials: SoftwareFinancials = {
   reverseDcf: {
     companyName: 'Adobe',
-    actualYear: 'FY25',
-    forwardYear: 'FY26E',
+    actualYear: 'FY26',
+    forwardYear: 'FY27E',
     paths: [
       {
         label: 'Free cash flow',
-        actual: 9.852,
-        forward: 10.44,
+        actual: 10.218,
+        forward: 10.77,
       },
     ],
-    startNote: 'consensus FY26E free cash flow',
+    startNote: 'FY27E free cash flow derived from management guidance',
     forwardNote:
-      'Consensus FY26E free cash flow of $10.44B from 34 analysts (stockanalysis.com, October 2026).',
-    sharesOutstanding: 0.3892,
-    netCash: -0.75,
+      'Management targets approximately $11B of FY27 operating cash flow (Q4 FY26 earnings release, 9 Dec 2026); free cash flow subtracts capital expenditures held at the FY26 level of $0.23B.',
+    sharesOutstanding: 0.387,
+    netCash: -0.145,
     netCashSource:
-      '$6.39B of debt minus $5.64B of cash, cash equivalents, and short-term investments, Q3 FY26 10-Q',
-    sharesSource: 'stockanalysis.com, October 2026',
+      '$6.09B of debt minus $5.95B of cash, cash equivalents, and short-term investments, Q4 FY26 earnings release balance sheet',
+    sharesSource:
+      'Q4 FY26 weighted-average basic shares, Q4 FY26 earnings release',
   },
-  guidanceYears: ['FY26E'],
+  guidanceYears: ['FY27E'],
   criticalMetrics: [
     {
       label: 'P/E ratio',
       values: [
-        43.0, 53.1, 48.2, 51.6, 44.1, 61.5, 33.8, 51.8, 41.7, 19.2, 16.4,
+        43.0, 53.1, 48.2, 51.6, 44.1, 61.5, 33.8, 51.8, 41.7, 19.2, 12.9, 9.7,
       ],
       format: { decimals: 1 },
       invertColor: true,
       median10y: 46.2,
       guidanceCount: 1,
       yearNotes: {
-        FY26E:
-          'Calculated from the default price of $320.13 divided by consensus diluted EPS of $19.50.',
+        FY27E:
+          'Calculated from the default price of $208.10 divided by the midpoint of GAAP diluted EPS guidance of $21.35.',
       },
     },
     {
       label: 'P/FCF ratio',
       values: [
-        25.2, 32.9, 33.2, 37.8, 43.6, 43.1, 21.7, 40.5, 29.5, 13.9, 12.6,
+        25.2, 32.9, 33.2, 37.8, 43.6, 43.1, 21.7, 40.5, 29.5, 13.9, 9.2, 7.1,
       ],
       format: { decimals: 1 },
       invertColor: true,
-      median10y: 33.0,
+      median10y: 33.1,
       guidanceCount: 1,
       yearNotes: {
-        FY26E:
-          'Calculated from the default price of $320.13 divided by consensus free cash flow per share of $25.46.',
+        FY27E:
+          'Calculated from the default price of $208.10 divided by free cash flow per share of $29.51, derived from guidance.',
       },
     },
     {
       label: 'PEG ratio',
-      values: [null, 1.16, 0.9, 3.35, 0.55, null, null, 3.04, 9.13, 0.55, 0.98],
+      values: [
+        null,
+        1.16,
+        0.9,
+        3.35,
+        0.55,
+        null,
+        null,
+        3.04,
+        9.13,
+        0.55,
+        1.37,
+        0.58,
+      ],
       format: { decimals: 2 },
       invertColor: true,
-      median10y: 1.16,
+      median10y: 1.27,
       guidanceCount: 1,
       yearNotes: {
-        FY26E:
-          'Calculated from the forward P/E of 16.4 divided by the FY25-to-FY26 EPS growth rate of 16.8%.',
+        FY27E:
+          'Calculated from the forward P/E of 9.7 divided by the FY26-to-FY27 EPS growth rate of 16.9%.',
       },
     },
   ],
@@ -317,83 +334,96 @@ const financials: SoftwareFinancials = {
     {
       label: 'Diluted EPS',
       values: [
-        2.32, 3.38, 5.2, 6.0, 10.83, 10.02, 10.1, 11.82, 12.36, 16.7, 19.5,
+        2.32, 3.38, 5.2, 6.0, 10.83, 10.02, 10.1, 11.82, 12.36, 16.7, 18.27,
+        21.35,
       ],
       format: { prefix: '$', decimals: 2 },
-      median10y: 10.06,
+      median10y: 10.46,
       guidanceCount: 1,
+      yearNotes: {
+        FY27E:
+          'Midpoint of GAAP diluted EPS guidance of $21.25 to $21.45 (non-GAAP $28.00 to $28.20), Q4 FY26 earnings release.',
+      },
     },
     {
       label: 'Free cash flow per share',
       values: [
-        3.96, 5.46, 7.56, 8.19, 10.93, 14.31, 15.71, 15.12, 17.51, 23.07, 25.46,
+        3.96, 5.46, 7.56, 8.19, 10.93, 14.31, 15.71, 15.12, 17.51, 23.07, 25.61,
+        29.51,
       ],
       format: { prefix: '$', decimals: 2 },
-      median10y: 12.62,
+      median10y: 14.71,
       guidanceCount: 1,
       yearNotes: {
-        FY26E:
-          'Derived from consensus free cash flow of $10.44B divided by estimated diluted shares of ~410M.',
+        FY27E:
+          'Derived from guided operating cash flow of ~$11B less FY26-level capital expenditures of $0.23B, divided by guided diluted shares of ~365M.',
       },
     },
     {
       label: 'ROE %',
       values: [
         15.74, 20.03, 27.67, 28.03, 39.66, 32.59, 33.85, 32.86, 39.42, 61.34,
+        59.97,
       ],
       format: { suffix: '%', decimals: 2 },
       deltaMode: 'add',
-      median10y: 33.22,
+      median10y: 33.36,
     },
     {
       label: 'ROIC %',
       values: [
         12.54, 16.38, 19.21, 20.11, 30.21, 25.45, 26.13, 26.91, 28.14, 40.12,
+        39.96,
       ],
       format: { suffix: '%', decimals: 2 },
       deltaMode: 'add',
-      median10y: 25.79,
+      median10y: 26.52,
     },
     {
       label: 'Debt to equity ratio',
-      values: [0.25, 0.22, 0.44, 0.39, 0.31, 0.28, 0.3, 0.22, 0.4, 0.53],
+      values: [0.25, 0.22, 0.44, 0.39, 0.31, 0.28, 0.3, 0.22, 0.4, 0.53, 0.5],
       format: { decimals: 2 },
       invertColor: true,
-      median10y: 0.31,
+      median10y: 0.35,
     },
     {
       label: 'Sustainable growth rate %',
       values: [
         15.74, 20.03, 27.67, 28.03, 39.66, 32.59, 33.85, 32.86, 39.42, 61.34,
+        59.97,
       ],
       format: { suffix: '%', decimals: 2 },
       deltaMode: 'add',
-      median10y: 33.22,
+      median10y: 33.36,
     },
     {
       label: 'Net margin %',
       values: [
         19.96, 23.2, 28.69, 26.42, 40.88, 30.55, 27.01, 27.97, 25.85, 30.0,
-        31.5,
+        27.37, 27.82,
       ],
       format: { suffix: '%', decimals: 2 },
       deltaMode: 'add',
-      median10y: 27.49,
+      median10y: 27.67,
       guidanceCount: 1,
+      yearNotes: {
+        FY27E:
+          'GAAP net income implied by guidance ($21.35 EPS × ~365M diluted shares) divided by the $28.0B revenue guidance midpoint.',
+      },
     },
     {
       label: 'Free cash flow margin %',
       values: [
         34.09, 37.45, 41.66, 36.05, 41.25, 43.6, 42.01, 35.77, 36.61, 41.45,
-        39.23,
+        38.35, 38.46,
       ],
       format: { suffix: '%', decimals: 2 },
       deltaMode: 'add',
-      median10y: 39.35,
+      median10y: 39.8,
       guidanceCount: 1,
       yearNotes: {
-        FY26E:
-          'Derived from consensus free cash flow of $10.44B and consensus revenue of $26.61B.',
+        FY27E:
+          'Derived from free cash flow of $10.77B (guided operating cash flow less FY26-level capex) and the $28.0B revenue guidance midpoint.',
       },
     },
   ],
@@ -402,17 +432,18 @@ const financials: SoftwareFinancials = {
       'GAAP net income. FY20 inflated by a $1.1B one-time tax benefit from an intra-entity IP transfer. FY24 depressed by the $1B Figma termination fee.',
   },
   revenue: [
-    { year: 'FY16', revenue: 5.9, operatingIncome: 1.5, netIncome: 1.0 },
-    { year: 'FY17', revenue: 7.3, operatingIncome: 2.2, netIncome: 1.5 },
-    { year: 'FY18', revenue: 9.0, operatingIncome: 2.8, netIncome: 2.3 },
-    { year: 'FY19', revenue: 11.2, operatingIncome: 3.3, netIncome: 2.3 },
-    { year: 'FY20', revenue: 12.9, operatingIncome: 4.2, netIncome: 4.6 },
-    { year: 'FY21', revenue: 15.8, operatingIncome: 5.8, netIncome: 4.2 },
-    { year: 'FY22', revenue: 17.6, operatingIncome: 6.1, netIncome: 3.9 },
-    { year: 'FY23', revenue: 19.4, operatingIncome: 6.7, netIncome: 4.1 },
-    { year: 'FY24', revenue: 21.5, operatingIncome: 6.7, netIncome: 4.2 },
-    { year: 'FY25', revenue: 23.8, operatingIncome: 8.7, netIncome: 6.2 },
-    { year: 'FY26E', revenue: 26.61, operatingIncome: 11.97, netIncome: 7.24 },
+    { year: 'FY16', revenue: 5.9, operatingIncome: 1.5, netIncome: 1.2 },
+    { year: 'FY17', revenue: 7.3, operatingIncome: 2.2, netIncome: 1.7 },
+    { year: 'FY18', revenue: 9.0, operatingIncome: 2.8, netIncome: 2.6 },
+    { year: 'FY19', revenue: 11.2, operatingIncome: 3.3, netIncome: 3.0 },
+    { year: 'FY20', revenue: 12.9, operatingIncome: 4.2, netIncome: 5.3 },
+    { year: 'FY21', revenue: 15.8, operatingIncome: 5.8, netIncome: 4.8 },
+    { year: 'FY22', revenue: 17.6, operatingIncome: 6.1, netIncome: 4.8 },
+    { year: 'FY23', revenue: 19.4, operatingIncome: 6.7, netIncome: 5.4 },
+    { year: 'FY24', revenue: 21.5, operatingIncome: 6.7, netIncome: 5.6 },
+    { year: 'FY25', revenue: 23.8, operatingIncome: 8.7, netIncome: 7.1 },
+    { year: 'FY26', revenue: 26.6, operatingIncome: 9.4, netIncome: 7.3 },
+    { year: 'FY27E', revenue: 28.0, operatingIncome: 9.94, netIncome: 7.79 },
   ],
   expenses: [
     {
@@ -524,6 +555,17 @@ const financials: SoftwareFinancials = {
       nonOperating: 0.0,
       taxes: 1.6,
       dilutionAdjustment: 1.9,
+    },
+    {
+      year: 'FY26',
+      costOfRevenue: 3.0,
+      sellingGeneralAndAdmin: 9.3,
+      researchAndDev: 4.8,
+      depreciationAndAmortization: 0.8,
+      otherOperating: 0.2,
+      nonOperating: 0.0,
+      taxes: 2.1,
+      dilutionAdjustment: 2.1,
     },
   ],
   expensesDeducedLines: ['Total'],
