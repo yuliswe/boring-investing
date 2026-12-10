@@ -42,7 +42,7 @@ const hero: HeroData = {
   changePct: -0.44,
   priceNote: 'close, 17 November',
   summary:
-    'Designer of GPUs and accelerated computing platforms for AI training and inference, gaming, data center, professional visualization, and autonomous vehicles. NVIDIA designs chips and outsources fabrication to TSMC, earning software-like margins on a hardware business. Founder Jensen Huang resigned as CEO on 11 November 2026 and was reinstated on 22 November while a board investigation continues. NVIDIA delayed its Q3 FY27 10-Q after finding material weaknesses in internal control.',
+    'Designer of GPUs and accelerated computing platforms for AI training and inference, gaming, data center, professional visualization, and autonomous vehicles. NVIDIA designs chips and outsources fabrication to TSMC, earning software-like margins on a hardware business. Founder Jensen Huang resigned as CEO on 11 November 2026 and was reinstated on 22 November while a board investigation continues. NVIDIA filed its Q3 FY27 10-Q late, on 9 December, after finding material weaknesses in internal control, and says export-control fines over certain Taiwan deliveries are reasonably possible and could be material.',
 };
 
 const priceConfig: PriceConfig = {
@@ -437,6 +437,16 @@ const nvdaSections: SectionData[] = [
     kicker: 'Everything filed in the last twelve months, newest first.',
     kind: 'rows',
     entries: [
+      {
+        kind: '10-Q',
+        note: 'Quarterly report, thirteen weeks to 25 October, filed late',
+        date: 'Dec 9 2026',
+      },
+      {
+        kind: '8-K',
+        note: 'Jensen Huang’s salary cut to $1 through FY28; retention awards for other executives',
+        date: 'Dec 9 2026',
+      },
       {
         kind: 'NT 10-Q',
         note: 'Late filing notice for the Q3 FY27 10-Q, citing a board investigation and material weaknesses in internal control',
