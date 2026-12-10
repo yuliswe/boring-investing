@@ -149,7 +149,7 @@ export const cashFlowStatementLines = [
 ];
 
 export const offBalanceSheetCommitments = {
-  asOf: 'October 25, 2026 (Q3 FY27 CFO commentary)',
+  asOf: 'October 25, 2026 (Q3 FY27 10-Q)',
   columns: ['Total', 'FY27', 'FY28–31', 'FY32+'],
   rows: [
     {
@@ -189,7 +189,7 @@ export const offBalanceSheetCommitments = {
     },
     {
       label: 'Power & systems guarantees',
-      desc: 'Power and systems credit support guarantees first reported in Q3 FY27. The earnings release gives the maximum exposure but does not say whom they cover.',
+      desc: 'Guarantees, entered in Q3 FY27, for two special purpose entities that build power infrastructure or buy GPU systems and lease them to a third party over 5 to 20 years. NVIDIA pays if the counterparty defaults, up to a cap, and may take over the lease, power agreement, or GPU systems. The 10-Q does not name the entities or the third party.',
       values: ['≤-$9.5B', '—', '—', '—'],
     },
     {
@@ -317,8 +317,8 @@ export const circularOutflowYears = [
 export const circularOutflowLines = [
   {
     label: 'Equity stakes',
-    desc: 'Cash paid for equity in other companies, such as AI model makers, AI clouds, and infrastructure financiers.\nFY21 and FY22 are “Investments and other, net”, the only line the filings give for those years. FY26 adds the $5.0B Intel stake to $17.5B of private equity purchases. FY27E is $58.1B of equity purchases in the first nine months plus the $1.0B Naver placement and the $10.0B Anthropic IPO placement, both settled in Q4.',
-    values: [0.034, 0.024, 0.085, 0.862, 1.486, 22.502, 69.1],
+    desc: 'Cash paid for equity in other companies, such as AI model makers, AI clouds, and infrastructure financiers.\nFY21 and FY22 are “Investments and other, net”, the only line the filings give for those years. FY26 adds the $5.0B Intel stake to $17.5B of private equity purchases. FY27E is $58.1B of equity purchases in the first nine months, the $5.0B of equity investments committed for the rest of the year as of October 25, 2026, and the $11.0B of new investments made or committed from then through December 7, 2026, which matches the Naver and Anthropic placements.',
+    values: [0.034, 0.024, 0.085, 0.862, 1.486, 22.502, 74.1],
   },
   {
     label: 'Acquisitions',
@@ -350,7 +350,7 @@ export const circularOutflowYearDetails: Record<string, string> = {
   FY25: 'Equity stakes are purchases of non-marketable equity securities. Third-party debt is CoreWeave’s $7.5B facility from May 2024 and Lambda’s $0.5B GPU-backed loan from April 2024.',
   FY26: 'Equity stakes are $17.50B of non-marketable equity purchases plus the $5.00B Intel stake. Other public equity bought this year is mixed with debt securities in the filing and is not counted. Third-party debt is $6.6B of GPU-backed loans (Valor Compute Infrastructure for xAI $3.5B, CoreWeave $2.6B, Lambda $0.3B, Crusoe $0.2B) plus $14.8B of AI cloud and AI lab corporate debt (CoreWeave notes and convertibles $6.3B, xAI $5.0B, Nebius $2.75B, Crusoe $0.75B). Corporate bond holdings fell this year, so corporate bonds count as zero.',
   FY27E:
-    'Equity stakes are $58.10B paid in the first nine months plus $11.00B settled in Q4: the $1.00B Naver placement and the $10.00B Anthropic IPO placement. NVIDIA reported $5.00B of equity commitments for the rest of the year as of October 25, 2026, without naming them. The Q4 deals already exceed that, so the unnamed commitments are assumed to be among them rather than added on top. Acquisitions and the Groq payment cover the first nine months only. Corporate bonds are the $3.47B of debt convertible into public equity that NVIDIA held on October 25, 2026, when it held no other corporate bonds. Third-party debt runs through December 8, 2026: $96.8B of GPU-backed loans and leases (SpaceX $43.6B, CoreWeave $18.55B, Firmus $10.0B, Nscale $4.78B, IREN $4.0B, Volta $3.7B, xAI vehicle $3.4B, Zankore $3.1B, Lambda $2.7B, Mistral $0.83B, Nebius $0.8B, GMI Cloud $0.45B, Sharon AI $0.36B, Humain $0.29B, BUZZ HPC $0.13B, NexGen Cloud $0.11B, Corvex $0.04B) plus $24.65B of AI cloud corporate debt (Nebius $13.25B, CoreWeave $9.95B, Nscale $0.9B, Core42 $0.55B). Zankore’s $3.1B loan is counted although its syndication has stalled. Naver’s mandated $7.3B financing is not counted.',
+    'Equity stakes are $58.10B paid in the first nine months, of which the 10-Q puts $46.44B of net additions into non-marketable securities, plus $5.00B committed for the rest of the year as of October 25, 2026, and $11.00B of new investments made or committed after the quarter through December 7, 2026. The 10-Q calls the $11.00B new, so it is added to the earlier commitments rather than netted against them, and it matches the $1.00B Naver and $10.00B Anthropic placements. Acquisitions and the Groq payment cover the first nine months only. Corporate bonds are the $3.47B of debt convertible into public equity that NVIDIA held on October 25, 2026, when it held no other corporate bonds. Third-party debt runs through December 8, 2026: $96.8B of GPU-backed loans and leases (SpaceX $43.6B, CoreWeave $18.55B, Firmus $10.0B, Nscale $4.78B, IREN $4.0B, Volta $3.7B, xAI vehicle $3.4B, Zankore $3.1B, Lambda $2.7B, Mistral $0.83B, Nebius $0.8B, GMI Cloud $0.45B, Sharon AI $0.36B, Humain $0.29B, BUZZ HPC $0.13B, NexGen Cloud $0.11B, Corvex $0.04B) plus $24.65B of AI cloud corporate debt (Nebius $13.25B, CoreWeave $9.95B, Nscale $0.9B, Core42 $0.55B). Zankore’s $3.1B loan is counted although its syndication has stalled. Naver’s mandated $7.3B financing is not counted.',
 };
 
 export const reverseDcfInputs = {
@@ -445,8 +445,13 @@ export const circularFinancingDeals = {
       values: ['$23.2–31.2B', 'FY21–27', 'Equity', 'Unknown'],
     },
     {
+      label: 'Unattributed commitments',
+      desc: 'Equity investments NVIDIA had committed to make in the rest of FY27 as of October 25, 2026, in a frontier lab, infrastructure financiers, and other private companies, subject to contingencies, per the Q3 FY27 10-Q. The filing does not name them, and it lists the Naver and Anthropic placements separately as new investments made after the quarter.',
+      values: ['$5.0B', 'FY27', 'Equity', 'Unknown'],
+    },
+    {
       label: 'Total counted',
-      values: ['$124.5B', 'FY21–27', '', ''],
+      values: ['$129.5B', 'FY21–27', '', ''],
     },
     {
       label: 'Not counted: Synopsys and Nokia',

@@ -35,20 +35,17 @@ Analytical method: [software](../../methods/software.md)
   mining inventory glut, combined with the ARM termination charge, resulting
   in much lower operating income ($4.22B vs $10.04B in FY22).
 
-- **Q3 FY27 sources.** The Q3 FY27 10-Q had not been filed when the page was
-  updated (November 2026), so Q3 figures come from the November 17, 2026 8-K
-  exhibits: the press release, CFO commentary, and supplemental financial
-  information. Replace them with 10-Q figures once it is filed, in particular
-  the split of the $58.10B of nine-month equity purchases between marketable
-  and non-marketable securities, which the 8-K does not give. NVIDIA filed an
-  NT 10-Q on December 4, 2026, citing the board investigation and material
-  weaknesses, so the 10-Q is expected around December 9.
+- **Q3 FY27 sources.** Q3 figures come from the 10-Q filed late on December
+  9, 2026, after an NT 10-Q on December 4 that cited the board investigation
+  and material weaknesses. Every figure the page first took from the November
+  17, 2026 8-K matched the 10-Q.
 
-- **FY27 Q4 equity.** The Equity stakes line counts the Q4 deals that have
-  settled (Naver $1.0B and Anthropic $10.0B) instead of the $5.0B of unnamed
-  equity commitments in the Q3 CFO commentary, on the assumption that those
-  commitments are among the Q4 deals. Revisit this when the 10-K reports
-  full-year equity purchases.
+- **FY27 Q4 equity.** The Equity stakes line adds the $5.0B of equity
+  commitments for the rest of FY27 as of October 25, 2026 to the $11.0B of
+  new investments made or committed from then through December 7, 2026,
+  because the 10-Q calls the $11.0B new. The $11.0B matches the Naver and
+  Anthropic placements. Revisit this when the 10-K reports full-year equity
+  purchases.
 
 - **Q3 FY27 reporting changes.** From Q3 FY27 NVIDIA reports Data Center
   (split into Hyperscale and AI Clouds, Industrial & Enterprise) and Edge

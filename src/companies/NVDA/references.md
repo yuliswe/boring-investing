@@ -12,6 +12,12 @@
   <https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm>
 - NT 10-Q for Q3 FY27 (December 4, 2026)
   <https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm>
+- Q3 FY27 10-Q (filed December 9, 2026): equity purchases and non-marketable
+  additions, commitments, guarantees (Note 8), new investments through
+  December 7, and export-control contingency
+  <https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm>
+- 8-K on executive compensation (filed December 9, 2026)
+  <https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm>
 
 ## XBRL data
 
